@@ -1,0 +1,207 @@
+        <!DOCTYPE html>
+        <html lang="pt-BR">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Uma Surpresa Para Você</title>
+            <link rel="stylesheet" href="style.css">
+            <!-- Importando fontes do Google Fonts -->
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+            <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+            <style>
+                /* CSS do Carrossel para garantir o layout correto */
+                .carousel-container {
+                    position: relative;
+                    width: 100%;
+                    max-width: 600px; /* Largura máxima do carrossel */
+                    margin: 0 auto;
+                    overflow: hidden; /* Esconde as imagens laterais */
+                    border-radius: 10px;
+                }
+
+                .carousel-track {
+                    display: flex; /* Coloca as imagens lado a lado */
+                    transition: transform 0.5s ease-in-out;
+                    width: 100%;
+                }
+
+                .carousel-slide {
+                    min-width: 100%; /* Garante que cada slide ocupe todo o espaço */
+                    box-sizing: border-box;
+                }
+
+                .carousel-slide img {
+                    width: 100%;
+                    height: 400px; /* Altura fixa para manter o padrão */
+                    object-fit: cover; /* Ajusta a imagem sem distorcer */
+                    display: block;
+                }
+
+                .carousel-button {
+                    position: absolute;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    background-color: rgba(0, 0, 0, 0.5);
+                    color: white;
+                    border: none;
+                    padding: 10px 15px;
+                    cursor: pointer;
+                    font-size: 24px;
+                    border-radius: 50%;
+                    z-index: 10;
+                }
+
+                .prev-button { left: 10px; }
+                .next-button { right: 10px; }
+            </style>
+        </head>
+        <body>
+            <!-- Tela de Entrada para permitir o som -->
+            <div id="overlay">
+                <h1>Uma Surpresa Para Você ❤</h1>
+                <button id="start-button">Abrir Presente</button>
+            </div>
+
+            <div class="container">
+                <header>
+                    <h1>Para o Amor da Minha Vida</h1>
+                </header>
+
+                <main>
+                    <!-- Player do Spotify -->
+                    <section class="spotify-player">
+                        <h2>Para começar inicie nossa Trilha Sonora</h2>
+                        <iframe id="spotify-frame" style="border-radius:12px" src="about:blank" data-src="https://open.spotify.com/embed/track/1j5N75y26nH2l0uPa9JlKe?utm_source=generator&autoplay=1" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+                    </section>
+
+                    <!-- Seção Onde Tudo Começou -->
+                    <section class="beginnings">
+                        <h2>Onde Tudo Começou</h2>
+                        <div class="beginnings-images">
+                            <div class="img-wrapper">
+                                <img src="Começo1.png" alt="Foto do início 1">
+                                <p>O dia em que tivemos as nossas primeiras conversas fora do trabalho, as primeiras risadas tontas, e foi aqui que começamos a querer mais um ao outro. </p>          </div>
+                            <div class="img-wrapper">
+                                <img src="Começo2.png" alt="Foto do início 2">
+                                <p>O dia em que fui pela primeira vez à sua casa, foi quando pedi sua mão ao seu pai e começamos esse namoro incrível.</p>                    </div>
+                            <div class="img-wrapper">
+                                <img src="Começo3.png" alt="Foto do início 3">
+                                <p>O início da nossa história linda, aqui foi onde eu te entreguei a aliança e demos mais um passo importante na nossa caminhada juntos.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="main-content">
+                        <div class="photo-container">
+                            <!-- TROQUE A FOTO PRINCIPAL AQUI -->
+                            <img src="Nois5.jpeg" alt="Foto do Casal" class="main-photo">
+                        </div>
+
+                        <div class="message">
+                            <h3>Meu Amor,</h3>
+                            <p>
+                                <!-- ESCREVA SUA MENSAGEM AQUI -->
+                             Cada dia que passa, admiro a mulher incrível que você é: esforçada, dedicada, com opinião própria e companheira. Se eu fosse ficar elogiando, não pararia mais. Mas é por isso que, a cada dia, tenho ainda mais a confirmação de que escolhi a pessoa certa para estar ao meu lado. Claro que todo casal tem seus desentendimentos, isso é normal, mas sabemos aproveitar muito cada felicidade juntos. E, ao seu lado, quero colecionar vários e vários momentos de gratidão e felicidade, pois sou muito feliz com você. Acima de tudo, EU TE AMO MUITO!
+                            </p>
+                            <p>
+                                Cada momento ao seu lado é um presente.
+                            </p>
+                        </div>
+                    </section>
+
+                    <!-- GALERIA DE MOMENTOS -->        
+                    <section class="gallery">
+                        <h2>Mais algumas fotinhas  <span class="heart">❤</span></h2>
+                        <div class="carousel-container">
+                            <div class="carousel-track">
+                                <!-- Troque as imagens abaixo pelas suas -->
+                                <div class="carousel-slide">
+                                    <img src="Nois1.png" alt="Lembrança 1">
+                                </div>
+                                <div class="carousel-slide">
+                                    <img src="Nois2.png" alt="Lembrança 2">
+                                </div>
+                                <div class="carousel-slide">
+                                    <img src="Nois3.png" alt="Lembrança 3">
+                                </div>
+                                <div class="carousel-slide">
+                                    <img src="Nois4.jpeg" alt="Lembrança 4">
+                                </div>
+                            </div>
+                            <button class="carousel-button prev-button">❮</button>
+                            <button class="carousel-button next-button">❯</button>
+                        </div>
+                    </section>
+                </main>
+
+                <footer>
+                    <p>Com todo o meu coração</p>
+                    <p class="signature">Arthur Feitosa Nogueira</p>
+                </footer>
+            </div>
+
+            <script>
+                const track = document.querySelector('.carousel-track');
+                const slides = Array.from(track.children);
+                const nextButton = document.querySelector('.next-button');
+                const prevButton = document.querySelector('.prev-button');
+
+                let currentIndex = 0;
+
+                const updateCarousel = () => {
+                    const slideWidth = slides[0].getBoundingClientRect().width;
+                    track.style.transform = `translateX(-${currentIndex * slideWidth}px)`;
+                    
+                    // Atualiza classe para manter compatibilidade com CSS
+                    slides.forEach(slide => slide.classList.remove('current-slide'));
+                    slides[currentIndex].classList.add('current-slide');
+                }
+
+                prevButton.addEventListener('click', () => {
+                    currentIndex--;
+                    if (currentIndex < 0) {
+                        currentIndex = slides.length - 1;
+                    }
+                    updateCarousel();
+                });
+
+                nextButton.addEventListener('click', () => {
+                    currentIndex++;
+                    if (currentIndex >= slides.length) {
+                        currentIndex = 0;
+                    }
+                    updateCarousel();
+                });
+
+                // Inicializa e ajusta ao redimensionar
+                window.addEventListener('resize', updateCarousel);
+                if (slides.length > 0) {
+                    slides[0].classList.add('current-slide');
+                }
+
+                // --- Lógica para o Overlay e Autoplay ---
+                const overlay = document.getElementById('overlay');
+                const startButton = document.getElementById('start-button');
+                const spotifyIframe = document.getElementById('spotify-frame');
+
+                startButton.addEventListener('click', () => {
+                    overlay.style.opacity = '0';
+                    setTimeout(() => { overlay.style.display = 'none'; }, 800);
+                    // Carrega a música apenas AGORA, garantindo que o navegador permita o som
+                    spotifyIframe.src = spotifyIframe.getAttribute('data-src');
+                });
+
+                // --- Animação de Scroll para aparecer as fotos ---
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('visible');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.2 });
+                document.querySelectorAll('.img-wrapper').forEach(img => observer.observe(img));
+            </script>
+        </body>
+        </html>
